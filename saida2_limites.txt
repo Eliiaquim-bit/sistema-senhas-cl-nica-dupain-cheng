@@ -1,0 +1,148 @@
+Bem-vindo ao Sistema de Gerenciamento de Senhas da Clinica!
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+===== CADASTRO DE PACIENTE =====
+Genero (F = feminino, M = masculino, O = outro): Idade: Possui necessidade especial? (S/N): Possui condicao de obesidade? (S/N): 
+Paciente cadastrado com sucesso!
+Senha gerada: N001
+Categoria: NORMAL
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+===== CADASTRO DE PACIENTE =====
+Genero (F = feminino, M = masculino, O = outro): Idade: Possui necessidade especial? (S/N): Possui condicao de obesidade? (S/N): 
+Paciente cadastrado com sucesso!
+Senha gerada: P001
+Categoria: PREFERENCIAL
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+===== CADASTRO DE PACIENTE =====
+Genero (F = feminino, M = masculino, O = outro): Idade: A paciente esta gestante? (S/N): A paciente e lactante? (S/N): Possui necessidade especial? (S/N): Possui condicao de obesidade? (S/N): 
+Paciente cadastrado com sucesso!
+Senha gerada: N002
+Categoria: NORMAL
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+===== CADASTRO DE PACIENTE =====
+Genero (F = feminino, M = masculino, O = outro): Idade: A paciente esta gestante? (S/N): A paciente e lactante? (S/N): Possui necessidade especial? (S/N): Possui condicao de obesidade? (S/N): 
+Paciente cadastrado com sucesso!
+Senha gerada: P002
+Categoria: PREFERENCIAL
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+===== CADASTRO DE PACIENTE =====
+Genero (F = feminino, M = masculino, O = outro): Idade: Possui necessidade especial? (S/N): Possui condicao de obesidade? (S/N): 
+Paciente cadastrado com sucesso!
+Senha gerada: P003
+Categoria: PREFERENCIAL
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+===== CADASTRO DE PACIENTE =====
+Genero (F = feminino, M = masculino, O = outro): Idade: Possui necessidade especial? (S/N): Possui condicao de obesidade? (S/N): 
+Paciente cadastrado com sucesso!
+Senha gerada: U001
+Categoria: URGENTE
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+===== CADASTRO DE PACIENTE =====
+Genero (F = feminino, M = masculino, O = outro): Idade: Possui necessidade especial? (S/N): Possui condicao de obesidade? (S/N): 
+Paciente cadastrado com sucesso!
+Senha gerada: N003
+Categoria: NORMAL
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+===== CADASTRO DE PACIENTE =====
+Genero (F = feminino, M = masculino, O = outro): Idade: Possui necessidade especial? (S/N): Possui condicao de obesidade? (S/N): 
+Paciente cadastrado com sucesso!
+Senha gerada: P004
+Categoria: PREFERENCIAL
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+========== PAINEL DA CLINICA ==========
+Senha em atendimento: nenhuma
+Proximas senhas (ordem de chamada): U001 P001 P002 P003 P004 ...
+Aguardando - Urgentes: 1 | Preferenciais: 4 | Normais: 3 | Total: 8
+Atendimentos concluidos: 0
+=======================================
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: Senhas emitidas: 8 | Atendimentos concluidos: 0 | Em espera: 8
+Sistema encerrado. Ate logo!

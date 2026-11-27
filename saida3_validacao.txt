@@ -1,0 +1,133 @@
+Bem-vindo ao Sistema de Gerenciamento de Senhas da Clinica!
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: Entrada invalida. Digite um numero entre 0 e 6.
+Escolha uma opcao: Entrada invalida. Digite um numero entre 0 e 6.
+Escolha uma opcao: 
+Nao ha pacientes aguardando para chamada.
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+Nao existe atendimento em andamento.
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+===== CADASTRO DE PACIENTE =====
+Genero (F = feminino, M = masculino, O = outro): Opcao invalida. Digite F, M ou O.
+Genero (F = feminino, M = masculino, O = outro): Idade: Entrada invalida. Digite um numero entre 0 e 120.
+Idade: Entrada invalida. Digite um numero entre 0 e 120.
+Idade: Entrada invalida. Digite um numero entre 0 e 120.
+Idade: Possui necessidade especial? (S/N): Resposta invalida. Digite S para sim ou N para nao.
+Possui necessidade especial? (S/N): Possui condicao de obesidade? (S/N): 
+Paciente cadastrado com sucesso!
+Senha gerada: P001
+Categoria: PREFERENCIAL
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+===== CADASTRO DE PACIENTE =====
+Genero (F = feminino, M = masculino, O = outro): Idade: Possui necessidade especial? (S/N): Possui condicao de obesidade? (S/N): 
+Paciente cadastrado com sucesso!
+Senha gerada: N001
+Categoria: NORMAL
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+===== CHAMADA REALIZADA =====
+Senha chamada: P001
+Categoria: PREFERENCIAL
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+Ja existe um paciente em atendimento (P001).
+Finalize esse atendimento antes de chamar outro.
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+Atendimento da senha P001 finalizado.
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+Nao existe atendimento em andamento.
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+===== CADASTRO DE PACIENTE =====
+Genero (F = feminino, M = masculino, O = outro): Idade: A paciente esta gestante? (S/N): 
+Cadastro cancelado: entrada encerrada.
+
+========== SISTEMA DE ATENDIMENTO ==========
+1 - Cadastrar paciente
+2 - Consultar proxima senha
+3 - Chamar proximo paciente
+4 - Finalizar atendimento
+5 - Exibir painel de chamadas
+6 - Mostrar quantidade em espera
+0 - Sair
+Escolha uma opcao: 
+Entrada encerrada.
+Senhas emitidas: 2 | Atendimentos concluidos: 1 | Em espera: 1
+Sistema encerrado. Ate logo!
