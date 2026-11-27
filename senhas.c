@@ -1,14 +1,3 @@
-/*
- * Sistema de Gerenciamento de Senhas de Atendimento Clinico
- *
- * Categorias (regras didaticas, nao substituem avaliacao clinica):
- *   U - Urgente      : idade > 80
- *   P - Preferencial : gestante, lactante, necessidade especial, obesidade,
- *                      mulher >= 60 anos, homem >= 65 anos
- *   N - Normal       : demais pacientes
- *
- * Ordem de chamada: U > P > N. Dentro de cada categoria, FIFO.
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
